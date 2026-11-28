@@ -1,7 +1,8 @@
 import { Outlet } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import { ThemeToggle } from "@/components/ThemeToggle";
+import { ThemeToggle } from "@/components/ThemeToggle";
+import { SourceNotice } from "@/components/SourceNotice";
 
 export function PublicLayout() {
   const { t } = useTranslation();
@@ -27,6 +28,7 @@ export function PublicLayout() {
       <footer className="border-t border-slate-200 bg-white py-6 dark:border-slate-800 dark:bg-[#0f172a]">
         <div className="mx-auto max-w-6xl px-4 text-center text-sm text-slate-500 dark:text-slate-400">
           {t("components.publicLayout.poweredBy")}
+<SourceNotice className="mt-1" />
         </div>
       </footer>
     </div>

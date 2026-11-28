@@ -1,5 +1,5 @@
 {
-  "brand": "EMP Recruit",
+  "brand": "Pinaka Recruit",
   "nav": {
     "groups": {
       "overview": "概要",
@@ -339,7 +339,7 @@
     "passwordLabel": "パスワード",
     "signingIn": "サインインしています...",
     "signIn": "サインイン",
-    "ecosystemNote": "パーツEMP HRMSエコシステム",
+    "ecosystemNote": "パーツPinaka HRエコシステム",
     "ssoFailed": "SSO??????????????????????????",
     "goToLogin": "???????",
     "heroTagline": "より明るい未来のためのスマート採用",

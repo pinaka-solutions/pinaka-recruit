@@ -129,7 +129,7 @@ export async function buildLinkedInFeed(orgId: number): Promise<string> {
   const xml =
     `<?xml version="1.0" encoding="utf-8"?>\n` +
     `<source>\n` +
-    `  <publisher>EMP Recruit</publisher>\n` +
+    `  <publisher>Pinaka Recruit</publisher>\n` +
     `  <publisherUrl>${xmlEscape(site)}</publisherUrl>\n` +
     `  <lastBuildDate>${xmlEscape(new Date().toUTCString())}</lastBuildDate>\n` +
     `${items}\n` +

@@ -138,7 +138,7 @@ export async function buildIndeedFeed(orgId: number): Promise<string> {
   const xml =
     `<?xml version="1.0" encoding="utf-8"?>\n` +
     `<source>\n` +
-    `  <publisher>EMP Recruit</publisher>\n` +
+    `  <publisher>Pinaka Recruit</publisher>\n` +
     `  <publisherurl>${xmlEscape(site)}</publisherurl>\n` +
     `  <lastBuildDate>${xmlEscape(now)}</lastBuildDate>\n` +
     `${items}\n` +

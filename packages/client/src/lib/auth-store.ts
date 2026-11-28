@@ -95,7 +95,7 @@ export function extractSSOToken(): string | null {
   localStorage.setItem('sso_source', 'empcloud');
   localStorage.setItem(
     'empcloud_return_url',
-    import.meta.env.VITE_EMPCLOUD_DASHBOARD_URL || 'https://test-empcloud.empcloud.com/dashboard',
+    import.meta.env.VITE_EMPCLOUD_DASHBOARD_URL || 'https://app.pinakasolutions.io/dashboard',
   );
 
   // Clean the URL immediately so the token doesn't linger

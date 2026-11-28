@@ -17,7 +17,8 @@ import toast from "react-hot-toast";
 import { useTranslation } from "react-i18next";
 import { useLogin } from "@/api/hooks";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import { useAuthStore } from "@/lib/auth-store";
+import { useAuthStore } from "@/lib/auth-store";
+import { SourceNotice } from "@/components/SourceNotice";
 
 type Feature = {
   title: string;
@@ -67,7 +68,7 @@ function RecruitBrand({ compact = false }: { compact?: boolean }) {
             : "text-lg font-bold tracking-tight text-white"
         }
       >
-        EMP Recruit
+        Pinaka Recruit
       </span>
     </div>
   );
@@ -85,7 +86,7 @@ function RecruitmentDashboardPreview() {
             <span className="flex h-5 w-5 items-center justify-center rounded-md bg-indigo-500">
               <BriefcaseBusiness className="h-3 w-3" />
             </span>
-            EMP Recruit
+            Pinaka Recruit
           </div>
           {["Dashboard", "Jobs", "Candidates", "Interviews", "Offers", "Analytics"].map(
             (item, index) => (
@@ -395,6 +396,7 @@ export function LoginPage() {
             <br />
             {t("auth.ecosystemTagline")}
           </p>
+          <SourceNotice className="mt-2 text-center" />
         </div>
       </section>
     </main>

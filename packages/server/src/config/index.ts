@@ -50,7 +50,7 @@ export const config = {
     port: parseInt(process.env.SMTP_PORT || "1025"),
     user: process.env.SMTP_USER || "",
     password: process.env.SMTP_PASSWORD || "",
-    from: process.env.SMTP_FROM || process.env.EMAIL_FROM || "recruit@empcloud.com",
+    from: process.env.SMTP_FROM || process.env.EMAIL_FROM || "recruit@pinakasolutions.io",
     sendgridApiKey: process.env.SENDGRID_API_KEY || "",
   },
 
@@ -68,9 +68,9 @@ export const config = {
     // LinkedIn/Indeed — must be a publicly reachable host, so it defaults to the
     // product domain rather than localhost. Override per environment with
     // PUBLIC_API_BASE_URL (e.g. http://localhost:4500 for local feed testing).
-    apiBaseUrl: process.env.PUBLIC_API_BASE_URL || "https://recruit.empcloud.com",
+    apiBaseUrl: process.env.PUBLIC_API_BASE_URL || "https://recruit.pinakasolutions.io",
     siteBaseUrl:
-      process.env.PUBLIC_SITE_BASE_URL || process.env.CORS_ORIGIN || "https://recruit.empcloud.com",
+      process.env.PUBLIC_SITE_BASE_URL || process.env.CORS_ORIGIN || "https://recruit.pinakasolutions.io",
   },
 
   // Public client URL — used to build join links for embedded interview rooms

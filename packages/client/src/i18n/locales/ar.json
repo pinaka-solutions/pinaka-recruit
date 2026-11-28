@@ -1,5 +1,5 @@
 {
-  "brand": "EMP Recruit",
+  "brand": "Pinaka Recruit",
   "nav": {
     "dashboard": "لوحة التحكم",
     "jobPostings": "إعلانات الوظائف",
@@ -367,7 +367,7 @@
     "passwordLabel": "كلمة المرور",
     "signingIn": "جارٍ تسجيل الدخول...",
     "signIn": "تسجيل الدخول",
-    "ecosystemNote": "جزء من منظومة EMP HRMS",
+    "ecosystemNote": "جزء من منظومة Pinaka HR",
     "ssoFailed": "??? ????? ?????? ??????. ???? ?????? ????? ?????? ??????.",
     "goToLogin": "???????? ??? ????? ??????",
     "heroTagline": "توظيف أذكى لمستقبل أكثر إشراقًا",
@@ -577,14 +577,14 @@
     "portalLayout": {
       "title": "بوابة المرشح",
       "requestAccess": "طلب الوصول",
-      "poweredBy": "مُشغّل بواسطة EMP Recruit"
+      "poweredBy": "مُشغّل بواسطة Pinaka Recruit"
     },
     "publicLayout": {
       "careers": "الوظائف",
-      "poweredBy": "مُشغّل بواسطة EMP Recruit"
+      "poweredBy": "مُشغّل بواسطة Pinaka Recruit"
     },
     "backToDashboard": {
-      "label": "EMP Cloud"
+      "label": "Pinaka HR"
     },
     "pagination": {
       "showing": "عرض {{start}}–{{end}} من {{total}}",

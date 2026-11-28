@@ -1,5 +1,5 @@
 {
-  "brand": "EMP Recruit",
+  "brand": "Pinaka Recruit",
   "nav": {
     "dashboard": "Panel",
     "jobPostings": "Ofertas de empleo",
@@ -346,7 +346,7 @@
     "passwordLabel": "Contraseña",
     "signingIn": "Iniciando sesión...",
     "signIn": "Iniciar sesión",
-    "ecosystemNote": "Parte del ecosistema EMP HRMS",
+    "ecosystemNote": "Parte del ecosistema Pinaka HR",
     "ssoFailed": "Error de inicio de sesi?n SSO. Intenta iniciar sesi?n manualmente.",
     "goToLogin": "Ir a iniciar sesi?n",
     "heroTagline": "Contratación inteligente para un futuro mejor",
@@ -538,14 +538,14 @@
     "portalLayout": {
       "title": "Portal del candidato",
       "requestAccess": "Solicitar acceso",
-      "poweredBy": "Con la tecnología de EMP Recruit"
+      "poweredBy": "Con la tecnología de Pinaka Recruit"
     },
     "publicLayout": {
       "careers": "Empleo",
-      "poweredBy": "Con la tecnología de EMP Recruit"
+      "poweredBy": "Con la tecnología de Pinaka Recruit"
     },
     "backToDashboard": {
-      "label": "EMP Cloud"
+      "label": "Pinaka HR"
     },
     "pagination": {
       "showing": "Mostrando {{start}}–{{end}} de {{total}}",

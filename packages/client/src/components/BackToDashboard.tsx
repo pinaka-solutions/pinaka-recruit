@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 
-const DEFAULT_RETURN_URL = "https://test-empcloud.empcloud.com/dashboard";
+const DEFAULT_RETURN_URL = "https://app.pinakasolutions.io/dashboard";
 
 /** Only allow https return URLs on empcloud.com hosts — the value comes from
  *  localStorage and could otherwise be a javascript:/phishing URL (audit L9). */
@@ -8,7 +8,7 @@ function safeReturnUrl(raw: string | null): string {
   if (!raw) return DEFAULT_RETURN_URL;
   try {
     const u = new URL(raw);
-    if (u.protocol === "https:" && (u.hostname === "empcloud.com" || u.hostname.endsWith(".empcloud.com"))) {
+    if (u.protocol === "https:" && (u.hostname === "pinakasolutions.io" || u.hostname.endsWith(".pinakasolutions.io"))) {
       return raw;
     }
   } catch {

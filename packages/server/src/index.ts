@@ -85,8 +85,8 @@ app.use(
         logger.warn("CORS_ORIGIN=* is ignored in production; configure an explicit allowlist");
         return callback(new Error("Not allowed by CORS"));
       }
-      // Allow empcloud.com subdomains (production & test)
-      if (origin.endsWith(".empcloud.com") && origin.startsWith("https://")) {
+      // Allow pinakasolutions.io subdomains (production & test)
+      if (origin.endsWith(".pinakasolutions.io") && origin.startsWith("https://")) {
         return callback(null, true);
       }
       // Local dev only. `.ngrok-free.dev` is intentionally NOT trusted — those

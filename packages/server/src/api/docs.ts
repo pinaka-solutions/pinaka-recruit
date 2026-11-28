@@ -8,10 +8,10 @@ import { discoveredPaths } from "./route-recorder";
 const spec = {
   openapi: "3.0.3",
   info: {
-    title: "EMP Recruit API",
+    title: "Pinaka Recruit API",
     version: "1.0.0",
     description:
-      "Recruitment and applicant tracking module for the EMP HRMS ecosystem. Manages job postings, candidates, applications, interviews, offers, and onboarding.",
+      "Recruitment and applicant tracking module for the Pinaka HR suite. Manages job postings, candidates, applications, interviews, offers, and onboarding.",
   },
   servers: [{ url: "http://localhost:3001", description: "Local development" }],
   security: [{ bearerAuth: [] }],
@@ -56,7 +56,7 @@ const spec = {
       post: { tags: ["Auth"], summary: "Register a new organization", security: [], responses: { "201": { description: "Registered" } } },
     },
     "/api/v1/auth/sso": {
-      post: { tags: ["Auth"], summary: "SSO authentication via EMP Cloud token", security: [], responses: { "200": { description: "SSO login successful" } } },
+      post: { tags: ["Auth"], summary: "SSO authentication via Pinaka HR token", security: [], responses: { "200": { description: "SSO login successful" } } },
     },
     "/api/v1/auth/refresh-token": {
       post: { tags: ["Auth"], summary: "Refresh access token", security: [], responses: { "200": { description: "New tokens" } } },
@@ -540,7 +540,7 @@ export function swaggerUIHandler(_req: Request, res: Response) {
   );
   res.setHeader("Content-Type", "text/html");
   res.send(`<!DOCTYPE html>
-<html><head><title>EMP Recruit API</title>
+<html><head><title>Pinaka Recruit API</title>
 <link rel="stylesheet" href="/api/docs/ui/swagger-ui.css">
 </head><body>
 <div id="swagger-ui"></div>

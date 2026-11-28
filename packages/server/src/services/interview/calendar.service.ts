@@ -99,7 +99,7 @@ export function generateICSContent(
   return [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//EMP Recruit//Interview Scheduler//EN",
+    "PRODID:-//Pinaka Recruit//Interview Scheduler//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",

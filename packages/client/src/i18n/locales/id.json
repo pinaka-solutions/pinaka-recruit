@@ -1,5 +1,5 @@
 {
-  "brand": "EMP Recruit",
+  "brand": "Pinaka Recruit",
   "nav": {
     "dashboard": "Dasbor",
     "jobPostings": "Lowongan Pekerjaan",
@@ -325,7 +325,7 @@
     "passwordLabel": "Kata sandi",
     "signingIn": "Sedang masuk...",
     "signIn": "Masuk",
-    "ecosystemNote": "Bagian dari ekosistem EMP HRMS",
+    "ecosystemNote": "Bagian dari ekosistem Pinaka HR",
     "heroTagline": "Perekrutan Cerdas untuk Masa Depan Cerah",
     "heroTitleTop": "Rekrut talenta",
     "heroTitleMiddle": "terbaik dengan",
@@ -509,14 +509,14 @@
     "portalLayout": {
       "title": "Portal Kandidat",
       "requestAccess": "Minta Akses",
-      "poweredBy": "Didukung oleh EMP Recruit"
+      "poweredBy": "Didukung oleh Pinaka Recruit"
     },
     "publicLayout": {
       "careers": "Karier",
-      "poweredBy": "Didukung oleh EMP Recruit"
+      "poweredBy": "Didukung oleh Pinaka Recruit"
     },
     "backToDashboard": {
-      "label": "EMP Cloud"
+      "label": "Pinaka HR"
     },
     "pagination": {
       "showing": "Menampilkan {{start}}–{{end}} dari {{total}}",

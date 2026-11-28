@@ -89,7 +89,7 @@ export async function getFeedXml(slug: string): Promise<string> {
 
   return `<?xml version="1.0" encoding="utf-8"?>
 <source>
-  <publisher>EmpCloud Recruit</publisher>
+  <publisher>Pinaka HR Recruit</publisher>
   <publisherurl>${config.clientUrl}</publisherurl>
 ${items}
 </source>`;

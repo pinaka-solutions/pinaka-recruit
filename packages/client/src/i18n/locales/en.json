@@ -1,5 +1,5 @@
 {
-  "brand": "EMP Recruit",
+  "brand": "Pinaka Recruit",
   "nav": {
     "groups": {
       "overview": "Overview",
@@ -340,7 +340,7 @@
     "passwordLabel": "Password",
     "signingIn": "Signing in...",
     "signIn": "Sign in",
-    "ecosystemNote": "Part of the EMP HRMS ecosystem",
+    "ecosystemNote": "Part of the Pinaka HR suite",
     "ssoFailed": "SSO login failed. Please try logging in manually.",
     "goToLogin": "Go to login",
     "heroTagline": "Smarter Hiring for a Brighter Tomorrow",
@@ -527,14 +527,14 @@
     "portalLayout": {
       "title": "Candidate Portal",
       "requestAccess": "Request Access",
-      "poweredBy": "Powered by EMP Recruit"
+      "poweredBy": "Powered by Pinaka Recruit"
     },
     "publicLayout": {
       "careers": "Careers",
-      "poweredBy": "Powered by EMP Recruit"
+      "poweredBy": "Powered by Pinaka Recruit"
     },
     "backToDashboard": {
-      "label": "EMP Cloud"
+      "label": "Pinaka HR"
     },
     "pagination": {
       "showing": "Showing {{start}}–{{end}} of {{total}}",

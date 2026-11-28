@@ -29,7 +29,8 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { ConfirmDialog } from "@/components/ConfirmDialog";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
-import { isAdminRole, canAccessRecruit } from "@/lib/roles";
+import { isAdminRole, canAccessRecruit } from "@/lib/roles";
+import { SourceNotice } from "@/components/SourceNotice";
 
 interface NavItem {
   to: string;
@@ -188,6 +189,7 @@ export function DashboardLayout() {
               <LogOut className="h-4 w-4" />
             </button>
           </div>
+          <SourceNotice className="mt-2 px-3" />
         </div>
       </div>
     );

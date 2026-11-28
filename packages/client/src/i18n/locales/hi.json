@@ -1,5 +1,5 @@
 {
-  "brand": "EMP Recruit",
+  "brand": "Pinaka Recruit",
   "nav": {
     "groups": {
       "overview": "अवलोकन",
@@ -339,7 +339,7 @@
     "passwordLabel": "पासवर्ड",
     "signingIn": "साइन इन हो रहा है...",
     "signIn": "साइन इन करें",
-    "ecosystemNote": "भागEMP HRMSपारिस्थितिकी तंत्र",
+    "ecosystemNote": "भागPinaka HRपारिस्थितिकी तंत्र",
     "ssoFailed": "SSO ????? ???? ???? ????? ???????? ??? ?? ????? ?????",
     "goToLogin": "????? ?? ????",
     "heroTagline": "बेहतर भविष्य के लिए स्मार्ट भर्ती",
