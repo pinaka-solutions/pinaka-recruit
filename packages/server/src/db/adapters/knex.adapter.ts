@@ -2,6 +2,7 @@
 // KNEX SQL ADAPTER — supports MySQL, PostgreSQL, SQLite
 // ============================================================================
 
+import path from "path";
 import knex from "knex";
 import type { Knex } from "knex";
 import { v4 as uuidv4 } from "uuid";
@@ -34,7 +35,8 @@ export class KnexAdapter implements IDBAdapter {
       },
       pool: config.pool || { min: 2, max: 10 },
       migrations: {
-        directory: "./src/db/migrations/sql",
+        // Relative to this file, so it finds src/*.ts under tsx and dist/*.js in the image.
+        directory: path.join(__dirname, "../migrations/sql"),
         extension: "ts",
         // In dev, developers switch between branches whose migration sets differ,
         // which leaves the knex_migrations table listing files not present on the
@@ -45,7 +47,7 @@ export class KnexAdapter implements IDBAdapter {
         disableMigrationsListValidation: process.env.NODE_ENV === "production" ? false : true,
       },
       seeds: {
-        directory: "./src/db/seeds/sql",
+        directory: path.join(__dirname, "../seeds/sql"),
         extension: "ts",
       },
     };

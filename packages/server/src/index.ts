@@ -53,6 +53,8 @@ import { swaggerUIHandler, openapiHandler } from "./api/docs";
 import { recordMounts } from "./api/route-recorder";
 
 const app = express();
+// One reverse proxy (Caddy) sits in front: use its X-Forwarded-For so rate limits are per client, not per proxy.
+app.set("trust proxy", 1);
 
 // Record route mounts for OpenAPI auto-discovery (before any .use mounts).
 recordMounts(app);

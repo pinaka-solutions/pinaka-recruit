@@ -26,11 +26,15 @@ RUN addgroup -S appgroup && adduser -S appuser -G appgroup
 COPY --from=builder /app/package.json /app/pnpm-workspace.yaml ./
 COPY --from=builder /app/node_modules ./node_modules
 COPY --from=builder /app/packages/shared/dist ./packages/shared/dist
+COPY --from=builder /app/packages/shared/node_modules ./packages/shared/node_modules
 COPY --from=builder /app/packages/shared/package.json ./packages/shared/
 COPY --from=builder /app/packages/server/dist ./packages/server/dist
 COPY --from=builder /app/packages/server/package.json ./packages/server/
 COPY --from=builder /app/packages/server/node_modules ./packages/server/node_modules
 
+# Uploads (resumes, recordings) live in /app/uploads, a mounted volume.
+RUN mkdir -p /app/uploads /app/logs && chown appuser:appgroup /app/uploads /app/logs
 USER appuser
 EXPOSE 4500
-CMD ["node", "packages/server/dist/index.js"]
+# tsconfig rootDir is ../ so the entry point is emitted under dist/server/src.
+CMD ["node", "packages/server/dist/server/src/index.js"]
